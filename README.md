@@ -6,3 +6,4 @@ Welcome to Click Inc! Build your kingdom, optimize your resources, and dominate 
 ## 📥 Download and Install
 Click the link below to get the official Windows Installer:
 *
+https://github.com/iusefists1/Click-Inc/releases/tag/v1.0.0
